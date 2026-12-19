@@ -1,3 +1,30 @@
+<!-- portfolio-language-guide -->
+# malek
+
+**English** · [Deutsch](#deutsch) · [Français](#français)
+
+Explore the malek source code and existing documentation. · TypeScript
+
+<details>
+<summary>Deutsch</summary>
+
+## Deutsch
+
+Quellcode und vorhandene Dokumentation von malek entdecken. · TypeScript
+
+</details>
+
+<details>
+<summary>Français</summary>
+
+## Français
+
+Découvrir le code source et la documentation existante de malek. · TypeScript
+
+</details>
+
+---
+
 # Stb
 
 This project was generated with [Angular CLI](https://github.com/angular/angular-cli) version 16.2.12.
@@ -8,24 +35,25 @@ Run `ng serve` for a dev server. Navigate to `http://localhost:4200/`. The appli
 
 ## Backend server
 
-This repository now includes a minimal Express backend that exposes REST APIs and connects to a SQL Server database. The SQL schema and example data can be found in `server/schema.sql`.
+The backend is now implemented with **ASP.NET Core Web API**. A SQL Server schema is provided at `Backend/Database/schema.sql`.
 
-1. Install dependencies:
+1. Install Node dependencies for the Angular frontend:
 
    ```bash
    npm install
    ```
 
-2. Configure the database connection by creating a `.env` file at the project root:
+2. Configure the database connection in `Backend/appsettings.json` if needed. By default it uses:
 
-   ```env
-   DB_USER=sa
-   DB_PASSWORD=password
-   DB_SERVER=localhost
-   DB_DATABASE=stb
+   ```json
+   {
+     "ConnectionStrings": {
+       "DefaultConnection": "Server=localhost;Database=stb;User Id=sa;Password=password;TrustServerCertificate=True;"
+     }
+   }
    ```
 
-3. Start the backend:
+3. Start the backend API:
 
    ```bash
    npm run server
