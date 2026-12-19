@@ -1,3 +1,30 @@
+<!-- portfolio-language-guide -->
+# malek
+
+**English** · [Deutsch](#deutsch) · [Français](#français)
+
+Explore the malek source code and existing documentation. · TypeScript
+
+<details>
+<summary>Deutsch</summary>
+
+## Deutsch
+
+Quellcode und vorhandene Dokumentation von malek entdecken. · TypeScript
+
+</details>
+
+<details>
+<summary>Français</summary>
+
+## Français
+
+Découvrir le code source et la documentation existante de malek. · TypeScript
+
+</details>
+
+---
+
 # Stb
 
 This project was generated with [Angular CLI](https://github.com/angular/angular-cli) version 16.2.12.
